@@ -6,6 +6,13 @@ import { isHoneypotTripped, validateContact } from "../lib/validateContact";
 import SectionHeading from "../components/SectionHeading";
 
 const fields = ["name", "email", "subject", "message"];
+const localHosts = new Set(["localhost", "127.0.0.1", "[::1]", "::1"]);
+
+function isLocalPreview() {
+  if (typeof window === "undefined") return false;
+  const { hostname, protocol } = window.location;
+  return protocol === "file:" || localHosts.has(hostname) || hostname.endsWith(".local");
+}
 
 function profileHref(value) {
   if (!value) return "";
@@ -92,9 +99,9 @@ export default function Contact() {
       return;
     }
 
-    if (!window.location.hostname.endsWith(".netlify.app")) {
+    if (isLocalPreview()) {
       setFormState("preview");
-      setStatusMessage("This preview checked your message, but it does not deliver it. On the Netlify deployment, the same form sends the message.");
+      setStatusMessage("This preview checked your message, but it does not deliver it. The deployed site sends the message.");
       return;
     }
 
@@ -115,7 +122,11 @@ export default function Contact() {
       setStatusMessage("Your message has been sent. Thank you.");
     } catch {
       setFormState("error");
-      setStatusMessage("The message could not be sent. Please try again in a moment.");
+      setStatusMessage(
+        email
+          ? "The message could not be sent. Please email me directly instead."
+          : "The message could not be sent. Please try again in a moment.",
+      );
     }
   }
 
@@ -123,7 +134,7 @@ export default function Contact() {
     <section id="contact" aria-labelledby="contact-heading" className="shell py-14 sm:py-16">
       <div className="grid gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
         <div>
-          <SectionHeading id="contact-heading" index="06" eyebrow="Contact" title={contactCopy.title} subtitle={contactCopy.text} />
+          <SectionHeading id="contact-heading" eyebrow="Contact" title={contactCopy.title} subtitle={contactCopy.text} />
           <address className="mt-10 not-italic">
             <dl>
               <ContactRow label="Location" icon={<MapPin className="h-4 w-4" aria-hidden="true" />}>

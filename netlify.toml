@@ -5,6 +5,12 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# New sites have form detection off by default, so the contact form is never
+# registered and every submission answers 404. Enable HTML form processing here;
+# also enable it under Forms in the Netlify UI, then redeploy.
+[build.processing]
+  ignore_html_forms = false
+
 [[headers]]
   for = "/*"
   [headers.values]

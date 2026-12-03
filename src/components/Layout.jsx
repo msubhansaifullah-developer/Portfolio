@@ -31,11 +31,14 @@ export default function Layout() {
       >
         Skip to content
       </a>
-      <Navbar />
-      <main id="main" tabIndex={-1} className="outline-none">
-        <Outlet />
-      </main>
-      <Footer />
+      {/* The fixed backdrop sits at z-0 so it paints above the opaque body background. */}
+      <div className="relative z-10">
+        <Navbar />
+        <main id="main" tabIndex={-1} className="outline-none">
+          <Outlet />
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 }

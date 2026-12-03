@@ -6,7 +6,7 @@ export default function About() {
     <section id="about" aria-labelledby="about-heading" className="shell py-14 sm:py-16">
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.62fr)] lg:gap-16">
         <div>
-          <SectionHeading id="about-heading" index="01" eyebrow="Profile" title={about.title} subtitle={about.subtitle} />
+          <SectionHeading id="about-heading" eyebrow="Profile" title={about.title} subtitle={about.subtitle} />
           <div className="mt-8 space-y-5 text-base leading-7 text-mist sm:text-[17px]">
             {about.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>

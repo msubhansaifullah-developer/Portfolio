@@ -70,6 +70,8 @@ assert(home.includes('data-netlify="true"'), "Netlify form attribute");
 assert(home.includes('name="form-name"'), "Netlify form-name field");
 assert(home.includes('name="bot-field"'), "honeypot field");
 assert(home.includes('name="email"'), "email field");
+const netlifyConfig = fs.readFileSync(path.resolve("netlify.toml"), "utf8");
+assert(/ignore_html_forms\s*=\s*false/.test(netlifyConfig), "netlify.toml must enable HTML form processing");
 assert(home.includes('id="about"') && home.includes('id="skills"') && home.includes('id="experience"'), "section ids");
 assert(home.includes('id="projects"') && home.includes('id="contact"'), "more section ids");
 assert(home.includes("/projects/proforce-security-system"), "project link");

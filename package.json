@@ -8,8 +8,7 @@
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-server && node scripts/prerender.mjs && node scripts/verify.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "serve": "node scripts/preview-static.mjs",
-    "og": "node scripts/generate-og.mjs",
-    "resume": "node scripts/generate-resume.mjs"
+    "og": "node scripts/generate-og.mjs"
   },
   "engines": {
     "node": ">=20"

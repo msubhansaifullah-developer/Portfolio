@@ -1,6 +1,7 @@
 import { Download, MapPin } from "lucide-react";
 import { hero, site } from "../data/content";
 import SocialLinks from "../components/SocialLinks";
+import TypingHeadline from "../components/TypingHeadline";
 
 export default function Hero() {
   return (
@@ -12,11 +13,16 @@ export default function Hero() {
             {hero.eyebrow}
           </p>
           <h1 className="mt-6 max-w-3xl font-serif text-[clamp(2.45rem,6vw,4.6rem)] leading-[1.04] tracking-tight text-balance text-paper">
-            <span className="block">
-              {hero.headingLead}{" "}
-              <span className="text-gradient inline-block px-0.5 italic">{hero.headingHighlight}</span>
+            <span className="sr-only">
+              {hero.headingLead} {hero.headingHighlight} {hero.headingTail}
             </span>
-            <span className="block">{hero.headingTail}</span>
+            <span aria-hidden="true" className="block">
+              {hero.headingLead}{" "}
+              <TypingHeadline phrases={hero.typingPhrases} className="italic" />
+            </span>
+            <span aria-hidden="true" className="block">
+              {hero.headingTail}
+            </span>
           </h1>
           <p className="mt-6 text-base text-paper sm:text-lg">{hero.role}</p>
           <p className="mt-5 max-w-xl text-base leading-7 text-mist sm:text-[17px]">{hero.summary}</p>

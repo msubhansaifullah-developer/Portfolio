@@ -7,9 +7,8 @@ export default function Projects() {
     <section id="projects" aria-labelledby="projects-heading" className="shell py-14 sm:py-16">
       <SectionHeading
         id="projects-heading"
-        index="04"
-        eyebrow="Selected work"
-        title="Featured Projects"
+        eyebrow="Portfolio"
+        title="Selected Work"
         subtitle="Business systems I contribute to as a Full Stack Developer at Shape Solutions (Pvt.) Ltd."
       />
       <div className="mt-12 space-y-10">

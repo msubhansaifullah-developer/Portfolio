@@ -7,7 +7,6 @@ export default function Experience() {
     <section id="experience" aria-labelledby="experience-heading" className="shell py-14 sm:py-16">
       <SectionHeading
         id="experience-heading"
-        index="03"
         eyebrow="Work"
         title="Experience"
         subtitle="My current role, and the work I do in it."

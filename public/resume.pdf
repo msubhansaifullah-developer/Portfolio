@@ -1,164 +1,74 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Annots [9 0 R 10 0 R 11 0 R 12 0 R] >>
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
 endobj
 6 0 obj
-<< /Length 6419 >>
-stream
-0.545 0.361 0.965 rg
-0 786 612 6 re f
-BT /F2 22 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 746.00 Tm (Abdul Subhan Durrani) Tj ET
-BT /F2 12 Tf 0.42 0.28 0.78 rg 1 0 0 1 48.00 718.00 Tm (Full Stack Developer) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 700.00 Tm (Islamabad, Pakistan) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 133.54 700.00 Tm (   |   ) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 154.70 700.00 Tm (0326 644 7696) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 218.09 700.00 Tm (   |   ) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 239.25 700.00 Tm (devsubhan01@gmail.com) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 686.00 Tm (www.linkedin.com/in/abdul-subhan-durrani-7302a2361) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 277.67 686.00 Tm (   |   ) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 298.84 686.00 Tm (abdulsubhan.netlify.app) Tj ET
-0.9 0.9 0.92 RG 1 w 48.00 674.00 m 564.00 674.00 l S
-BT /F2 9 Tf 0.42 0.28 0.78 rg 1 0 0 1 48.00 656.00 Tm (PROFILE) Tj ET
-0.82 0.82 0.85 RG 0.7 w 97.01 658.50 m 564.00 658.50 l S
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 640.00 Tm (I'm a Full Stack Developer currently working at Shape Solutions \(Pvt.\) Ltd. in Islamabad, where I contribute to) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 626.30 Tm (the development and maintenance of business applications and employee management systems.) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 606.60 Tm (My work involves developing Laravel applications, implementing backend business logic, managing databases,) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 592.90 Tm (building frontend functionality, and improving application workflows.) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 573.20 Tm (I enjoy solving real-world problems through clean code, efficient architecture, and user-focused development.) Tj ET
-BT /F2 9 Tf 0.42 0.28 0.78 rg 1 0 0 1 48.00 541.50 Tm (EXPERIENCE) Tj ET
-0.82 0.82 0.85 RG 0.7 w 116.01 544.00 m 564.00 544.00 l S
-BT /F2 12 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 525.50 Tm (Full Stack Developer) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 449.51 525.50 Tm (December 2025 - Present) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 510.50 Tm (Shape Solutions \(Pvt.\) Ltd. | Islamabad, Pakistan) Tj ET
-0.42 0.28 0.78 rg 50.20 494.10 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 491.50 Tm (Developing and maintaining Laravel-based applications.) Tj ET
-0.42 0.28 0.78 rg 50.20 480.00 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 477.40 Tm (Building and maintaining employee management systems.) Tj ET
-0.42 0.28 0.78 rg 50.20 465.90 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 463.30 Tm (Developing backend functionality and business logic.) Tj ET
-0.42 0.28 0.78 rg 50.20 451.80 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 449.20 Tm (Managing MySQL databases and Eloquent relationships.) Tj ET
-0.42 0.28 0.78 rg 50.20 437.70 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 435.10 Tm (Implementing employee workflows and approval processes.) Tj ET
-0.42 0.28 0.78 rg 50.20 423.60 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 421.00 Tm (Developing and integrating frontend components.) Tj ET
-0.42 0.28 0.78 rg 50.20 409.50 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 406.90 Tm (Working with APIs and third-party integrations.) Tj ET
-0.42 0.28 0.78 rg 50.20 395.40 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 392.80 Tm (Automating reports and repetitive business processes.) Tj ET
-0.42 0.28 0.78 rg 50.20 381.30 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 378.70 Tm (Troubleshooting and maintaining production applications.) Tj ET
-0.42 0.28 0.78 rg 50.20 367.20 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 364.60 Tm (Improving application performance and user experience.) Tj ET
-BT /F2 9 Tf 0.42 0.28 0.78 rg 1 0 0 1 48.00 338.50 Tm (TECHNICAL SKILLS) Tj ET
-0.82 0.82 0.85 RG 0.7 w 144.50 341.00 m 564.00 341.00 l S
-BT /F2 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 322.50 Tm (Backend Development) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 307.50 Tm (PHP, Laravel, REST APIs, MVC Architecture, Eloquent) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 294.00 Tm (ORM, Authentication & Authorization) Tj ET
-BT /F2 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 272.50 Tm (Database) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 257.50 Tm (MySQL, SQL, Database Design, Query Optimization) Tj ET
-BT /F2 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 317.00 322.50 Tm (Frontend Development) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 317.00 307.50 Tm (HTML5, CSS3, JavaScript, jQuery, Bootstrap, Vue.js,) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 317.00 294.00 Tm (Inertia.js) Tj ET
-BT /F2 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 317.00 272.50 Tm (Development Tools) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 317.00 257.50 Tm (Git, GitHub, Bitbucket, Postman, Composer, Laragon,) Tj ET
-BT /F1 10 Tf 0.33 0.33 0.37 rg 1 0 0 1 317.00 244.00 Tm (Cursor) Tj ET
-BT /F2 9 Tf 0.42 0.28 0.78 rg 1 0 0 1 48.00 210.50 Tm (SELECTED WORK) Tj ET
-0.82 0.82 0.85 RG 0.7 w 137.00 213.00 m 564.00 213.00 l S
-BT /F2 11.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 194.50 Tm (Proforce Security System) Tj ET
-BT /F1 9 Tf 0.33 0.33 0.37 rg 1 0 0 1 391.95 194.50 Tm (Workforce & Security Management System) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 179.50 Tm (A comprehensive security workforce management platform designed to manage employees, operational) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 165.50 Tm (activities, shift scheduling, payroll, and security-related business processes.) Tj ET
-0.42 0.28 0.78 rg 50.20 152.10 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 149.50 Tm (Worked on developing and maintaining different system modules, implementing backend business logic,) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 135.50 Tm (managing databases, improving workflows, and supporting production functionality.) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 120.50 Tm (Laravel, PHP, MySQL, JavaScript, jQuery, Bootstrap) Tj ET
-0.9 0.9 0.92 RG 0.6 w 48 36 m 564 36 l S
-BT /F1 8.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48 22 Tm (Full Stack Developer) Tj ET
-BT /F1 8.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 547.46 22 Tm (1 / 2) Tj ET
-endstream
+<<
+/Author (Muhammad Subhan Saifullah) /CreationDate (D:20261111130539+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261111130539+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Muhammad Subhan Saifullah - Laravel Developer) /Trapped /False
+>>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
 endobj
 8 0 obj
-<< /Length 2562 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3257
+>>
 stream
-0.545 0.361 0.965 rg
-0 786 612 6 re f
-BT /F1 9 Tf 0.33 0.33 0.37 rg 1 0 0 1 48 754 Tm (Abdul Subhan Durrani) Tj ET
-BT /F1 9 Tf 0.33 0.33 0.37 rg 1 0 0 1 497.49 754 Tm (Curriculum Vitae) Tj ET
-0.9 0.9 0.92 RG 0.6 w 48 746 m 564 746 l S
-BT /F2 11.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 724.00 Tm (Employee Onboarding Module) Tj ET
-BT /F1 9 Tf 0.33 0.33 0.37 rg 1 0 0 1 437.46 724.00 Tm (HRMS & Employee Onboarding) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 709.00 Tm (An employee onboarding solution designed to streamline the hiring and employee onboarding process.) Tj ET
-0.42 0.28 0.78 rg 50.20 695.60 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 693.00 Tm (Developed onboarding functionality, implemented validation rules, managed document workflows, and) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 679.00 Tm (worked on backend processing and approval logic.) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 664.00 Tm (Laravel, PHP, MySQL, JavaScript, Bootstrap) Tj ET
-BT /F2 11.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 641.00 Tm (Report Automation) Tj ET
-BT /F1 9 Tf 0.33 0.33 0.37 rg 1 0 0 1 444.45 641.00 Tm (Business Process Automation) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 626.00 Tm (A reporting automation solution designed to reduce manual reporting tasks and improve operational efficiency.) Tj ET
-0.42 0.28 0.78 rg 50.20 612.60 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 610.00 Tm (Worked on automating reporting processes and implementing backend logic for generating and managing) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 596.00 Tm (reports.) Tj ET
-BT /F1 9.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48.00 581.00 Tm (Laravel, PHP, MySQL, SQL) Tj ET
-BT /F2 11.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 558.00 Tm (Signage Inventory System) Tj ET
-BT /F1 9 Tf 0.33 0.33 0.37 rg 1 0 0 1 470.96 558.00 Tm (Inventory & Purchasing) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 543.00 Tm (An inventory management system where clients can purchase products, with stock, orders, pricing, and) Tj ET
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 48.00 529.00 Tm (payments kept in one place.) Tj ET
-0.42 0.28 0.78 rg 50.20 515.60 1.45 0 360 arc f
-BT /F1 10.5 Tf 0.09 0.09 0.11 rg 1 0 0 1 62.00 513.00 Tm (Worked on the signage inventory system, including the product purchasing flow for clients.) Tj ET
-0.9 0.9 0.92 RG 0.6 w 48 36 m 564 36 l S
-BT /F1 8.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 48 22 Tm (Full Stack Developer) Tj ET
-BT /F1 8.5 Tf 0.33 0.33 0.37 rg 1 0 0 1 547.46 22 Tm (2 / 2) Tj ET
-endstream
-endobj
-9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [154.70 698.00 218.09 709.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (tel:+923266447696) >> >>
-endobj
-10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [239.25 698.00 349.22 709.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (mailto:devsubhan01@gmail.com) >> >>
-endobj
-11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48.00 684.00 277.67 695.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://www.linkedin.com/in/abdul-subhan-durrani-7302a2361) >> >>
-endobj
-12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [298.84 684.00 399.18 695.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://abdulsubhan.netlify.app/) >> >>
-endobj
-13 0 obj
-<< /Title (Abdul Subhan Durrani CV) /Author (Abdul Subhan Durrani) /Subject (Full Stack Developer curriculum vitae) >>
+Gb!#]gN)%.&q/A5o[B$\V/Q^sq)48.`1HWRVNTZ8nd@lP'#t]cOHdH8b/`sbn1$qKR#+b,9#Uo]T[>a_b@se7NdjCoNRgL9VY%nj6,K;ZJqTt'1d.bYFS'i(lB/NO$.&3+Ea;%RFjJ#hr2f.cB:4?.@JCV8CPM'm_P)?;JkXQEA(,OZ,n)P6?G\ODJYS.j.U90p3<e0j.SM8sj2EoJ_UU0*r_:l!=bRC][ndI?H>3`:_BR7q4l,a%o.%/>WaTVD,/WD!G3^SWcAun(5>BGfm0%pBXsZ.1<.KcoKa'fU(2@MX%A@A?hpFTcB">J^eSH6ZP\Pu\^3PdY*_,Bb5aq34B0?lE3uL>qC%t0J'dag0-D600$Aq=NFEnij2,=[`V\gIN@9KTFNS7u"dMs$s3dNlM>8X6DjFeWJ>1MP'K1<1\Zl0+CPa"^BPJ[i.1F_;Ue]S'tH7*/M\N#_H\\'S[&a86#jZ8>6/]uYX1XJ6g#NgP-[llj%IM`Jn9#ASNRP&B,<SJRV9IP,qj_)f74oiXP4=/[]:'&@Q[!a(`Rck]5?auE!=*ePWDY['%#-aMSG2)aJ6d9QG^*\53\#>R*!hX'^[%gA4oJ"b1!Eo(T[%Bm'hs`\SW9^c28_<DfD<+\Yg"CRjY5HkRUb^6BY3@[d5g'n2=g-g7[$n_UKI&_oF*,ZNIC<(.QX3;rPqA`6qmK`/lM-g[41fpYnp+;Bhlo9&;C_eFniQZI=34OEf=uL_2RE;W8#+&lcZsHTN.pRV)c=VVRtgOg_%aq6qDN`Rgn$7KPRL:=%_8#.l8F`4dj#ioAZ;"&X]X+qKX2qKJ9o)Qi@b\8P\0McK`FnC=,gm(C6gJGKKn!'fPs!.3smZ(*OqOVerI4J;CojhVU`iP0!F&*W74Zu$3l@]R:<gH-nVJ(bfmP$Sn1q3%\]0cWYLLEc#IhE@AnK\C;/<EX*SMBBR#uEL:2/.c)Prh)UYKh8+i,WmA*pnml5R102nG:=cnC'E#-a>F<05W72_sa$"RuNd+e2tIt6qfb%e_5W</uQ=G=:(LHit'1s^@dm]g!a(%$6H.scFQ2gX0+W"Y`(ZKLo*e[nBaS6]DAT2Y7Lio9aq5Mo5/YSp4m)a"tp]Br`_gU!L)T'Ne9pCDeRM]R4!i*ZO"FoWelIrr@e,fXD)ZrWUOk6/P-(1C5@+j@iNRF#/p^Y)*=oFR?>PoCfVQktu=BTm':=VPkAL'c!%@SeW)85`PfYR3=PJh5T@ppm'PU[(%V%nh3FMU(7)>Y8,LC`=bn3*fFLc5UkdO=Scms7uV0>JqskTEdKPE3i-q.'2JYAZeh4a&FQMAg)9d(jn<pkS3FDFdD`d;DSXtD=b8bCffYfeKTof;*KZD*7O/s7A.T@od7d%V5,Z5ARV``IE:uk7?TeJA%J'2;`_WVUGC0(ZU>S0/1WFZ54_mZYl$U7_fi"'b/958Q!_kS!b0p7/+ir,HlMS`MMkpo.@3I4TgnLVBNrP<FJ1+F@617iWXrrEPg-$;P05-52snJg0Y3JCTb1:<h_o'#F8H17_[\PpS=EoWSZk'Olg4O3(nuS8<;mQ$anG@-nD40O8UW)Vf6d3C?fq[7.mq:)9_/Db`b"#.]0<o/h-:QoY-,]D#ZXj8,19gu,"P9@Vt9?Xg2%b\kT![_r2)O@KCF25XX_p"c=gVflN=t4f+BZ"STMSCZp2oW?H*/KU6?!C&fc!e1=*:s5a(::*93^?8:On.]F7,FCZkRQ6s.rd0o/e>)UftR5&Y"9dacU]QsI+?s&H]4*:%k&L'*CW+.ib'B+Qh+]e>&c]0&a05t6N:aF>pt:8\okp6\U,^`:g1iI)P2H+YTHo_/U1@SC\?6;\q_U7$[U"R>UR?9Z='iNmX2i-32FK<S%U/1J;mM:l(tO$iJ%`qJ<.j_P=.7MDB"aU4F\_.6!FjrEk>^g"gQ:-#dRS6`'b2Rfm(deL_RLhjQP5I_";8>7I2^7O,M9eK3gh[]T#l5'D4KRO:tU&Srm8$2ag4OS$H&Cl3XIKhZ;j-Jm^5DZVSbJS_=%!+7]JF-e@oVLSm!u*Zi-I^G$$Q5kiX.T4uHNbGG$J/9nWnMKLpAjL83h?.I(t?VW<n))b2B2>RjHsC14h9^jSB;(?aKXHOH];f-"m0n[_+'ap`Cqb4e.*355c@A<$?JF0_W`8[:PGg`cr7"u)LT\mUh^P=/-fl!C;*BX@o:DA(bG8"KGo2-b$(#81FkKC-Ap?nBb\l2_-Cl`]]-a7+XQ@ZeSWFmSUAB/Uu>4F56ONdmj#RgOCr@5GZ]kR,$G?tTWkVi)#*EZq1$<dPq!D3pQ\$fkj0LKM-(%K=2UYbJ7j5DYeNq[Co8edfEL#e8X2^u+n,K"/n(gF',"HYCn0?Tpui@\Y$Y/Qj[)Gu+Et50K\KiKW/j4'.BAJD<impTcQnDs>V*0khLYioiLR7]M)#ON3\J>0D@eFtE@?eE!k8BWHDIh^>3+A*mgTW"\q9]$@G,Uq64qD80"L'J76ebf!cH1>Q?F&Tr@BZ+*oZk9k$JRhP:T;B=dHBqPUi-;E^cXgYM$8EKYYl73A@6CAOf&tX#OPVOW^1gN*`"J>',pD)+P$'Fo1ZR)^\)k")p#CqaI\)5W/S1S4j/m.i?"jF065dc[5Xp_/T(=lO<a/f5XHs=,S%jci`u[RD$BoZpkW[S'Z`/[UB[2`[kDpGS7GdD8".h)jIt]Hem)*NZduCggP6NB"oD/fVK-ZN,.joSeTO=9[g4i!;_gf;B4WG0O1&'WW0!18\@;p8e0IUX[Zdo53`<3XPkR_\-L<>hpm:O+W<e1PjG:%IFk5nAiQ'fmM^*\WtXri_`C0Cc15G5`rG(Ae9Qb1jP.iY-RCnR++,j$Io8SFA-8P^&;RX:o&1')G"]gk31U]m_!u6a;*(JHegr?Z=XmlZl.=H67@?Sg$G!e6oZA/$#JY9C&nUmOBMN90WS@.7e9>ie.kWLYH,G-ZcRk?i+&@opB31EeQ?Ic'2\ohhc[TF:]"ak![oYQ6$23eISkJNj!]lgN*VZYnW/;Bt\O(+>K>\812t1Y7b]3?T<eF]Zh1u"!WPJY>DC-&kD^Lh>Vl'Ro7d%gYmlql.T+"8pT#%:$l11PRjEdBTr?&jTi80C/<sL"**"]D,,166EQiHD3^S-1FD3mn5J"`hM3KZ1`MIYid3hD*GPU\EZ+EXY,dV%89^*9$%2YMX9d+M6bID3KSj!7nWENuMpn%/NrO/"`(QG<(2&V!@3?%'r[gM64(p3ls_:Gho4o?S=d~>endstream
 endobj
 xref
-0 14
+0 9
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000121 00000 n 
-0000000218 00000 n 
-0000000320 00000 n 
-0000000493 00000 n 
-0000006964 00000 n 
-0000007100 00000 n 
-0000009714 00000 n 
-0000009871 00000 n 
-0000010040 00000 n 
-0000010238 00000 n 
-0000010411 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000916 00000 n 
+0000000975 00000 n 
 trailer
-<< /Size 14 /Root 1 0 R /Info 13 0 R >>
+<<
+/ID 
+[<ac94eb2d9b553080a1cc0a76ed52c12b><ac94eb2d9b553080a1cc0a76ed52c12b>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
 startxref
-10546
+4323
 %%EOF

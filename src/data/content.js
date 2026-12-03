@@ -48,6 +48,7 @@ export const hero = {
   eyebrow: "HELLO, I'M ABDUL SUBHAN",
   headingLead: "Building",
   headingHighlight: "Digital Experiences",
+  typingPhrases: ["Digital Experiences", "Scalable Systems", "Business Workflows"],
   headingTail: "That Make an Impact.",
   role: "Full Stack Developer | Laravel & Modern Web Technologies",
   summary:

@@ -14,7 +14,6 @@ export default function Skills() {
     <section id="skills" aria-labelledby="skills-heading" className="shell py-14 sm:py-16">
       <SectionHeading
         id="skills-heading"
-        index="02"
         eyebrow="Capabilities"
         title="Technical Skills"
         subtitle="Technologies I use for backend, frontend, database, and day-to-day development work."

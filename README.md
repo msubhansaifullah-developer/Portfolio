@@ -18,7 +18,7 @@ Empty values stay hidden as links. The contact section shows “Not added yet”
 
 If Netlify gives you a different domain, change `url` in that same file and rebuild. Canonical URLs, Open Graph tags, `sitemap.xml`, `robots.txt`, and JSON-LD all come from `url`.
 
-Replace `public/resume.pdf` with your own CV if you have one. `npm run resume` rebuilds the included CV from the site content and overwrites that file. The generated CV uses only the role, skills, and projects recorded in `src/data/content.js`. It does not add education, certifications, or earlier jobs.
+`public/resume.pdf` is the CV every download link serves, byte for byte. There is no resume generator in the project, so replace that file to update the CV.
 
 Project thumbnails are interface illustrations. Do not replace them with internal production screenshots, employee data, or private source code.
 
@@ -48,14 +48,21 @@ No environment variables are required.
 
 ## Contact form
 
-The form posts to Netlify Forms. The prerendered homepage includes `data-netlify="true"`, a `form-name` field, and a honeypot field named `bot-field`.
+The form posts to Netlify Forms. The prerendered homepage includes `data-netlify="true"`, a `form-name` field, and a honeypot field named `bot-field`. `public/contact.html` is the static form blueprint that submissions post to.
 
-Validation runs in the browser: name, email, subject, and message are required, and the email must contain a domain. A local preview validates the fields and then tells you the message was not sent. Messages are delivered only from a `*.netlify.app` host.
+Validation runs in the browser: name, email, subject, and message are required, and the email must contain a domain. A local preview (`localhost`, `127.0.0.1`) validates the fields and then tells you the message was not sent. Any deployed host delivers the message, including a custom domain.
 
-After the first production deploy:
+Form detection is off by default for sites created after April 12, 2023. With it off, Netlify never registers the `contact` form, every submission answers with a 404, and the page shows “The message could not be sent.” Two steps turn it on, and both need a fresh deploy afterwards:
+
+1. `netlify.toml` sets `build.processing.ignore_html_forms = false`, so the build parses HTML forms at deploy time.
+2. In Netlify, go to **Forms** and select **Enable form detection**. The UI can still read “disabled” after that, because it reads a separate setting from the build.
+
+To check whether the form is registered, view the source of the deployed homepage. The `<form>` no longer carries `data-netlify="true"`, and Netlify has added its own hidden `form-name` input. A test submission then appears under **Forms → Verified submissions**.
+
+After the first successful submission:
 
 1. Open the site in Netlify.
-2. Go to **Forms** and confirm a form named `contact`.
+2. Confirm a form named `contact` is listed.
 3. Open **Form notifications** and send submissions to your real inbox.
 
 Until that notification is saved, messages stay in the Netlify Forms dashboard. reCAPTCHA is not included because it needs API keys that were not provided. The honeypot is the built-in spam control. You can also turn on Netlify’s spam filter in the form settings.

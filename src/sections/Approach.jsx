@@ -9,7 +9,6 @@ export default function Approach() {
     <section id="approach" aria-labelledby="approach-heading" className="shell py-14 sm:py-16">
       <SectionHeading
         id="approach-heading"
-        index="05"
         eyebrow="Practice"
         title="Development Approach"
         subtitle="A practical way of building business software."
